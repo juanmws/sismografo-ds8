@@ -1,0 +1,466 @@
+# Prueba real del 27 nov 2026: ESP32 en la red Juan (iPhone), broker.hivemq.com y la laptop como buzzer
+
+## Consola del ESP32
+ets Jul 29 2019 12:21:46
+�ets Jul 29 2019 12:21:46
+
+rst:0x1 (POWERON_RESET),boot:0x13 (SPI_FAST_FLASH_BOOT)
+configsip: 0, SPIWP:0xee
+clk_drv:0x00,q_drv:0x00,d_drv:0x00,cs0_drv:0x00,hd_drv:0x00,wp_drv:0x00
+mode:DIO, clock div:2
+load:0x3fff0030,len:4200
+load:0x40078000,len:15236
+load:0x40080400,len:3344
+entry 0x400805a8
+    1.9 s  Buscando Wi-Fi: Juan, HotspotJuan. En el iPhone: Ajustes > Compartir Internet abierto, con Maximizar compatibilidad (2,4 GHz)
+    3.1 s  Calibracion: reposo X 1.010  Y 0.015  Z 0.036 g, desviacion 0.0019 g
+    3.1 s  Sistema armado, modo normal
+    3.1 s  Memoria libre: Python 85 KB, interna 19 KB; red ----
+    3.6 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+    3.9 s  Wi-Fi conectado a Juan (IP 172.20.10.2)
+    4.1 s  RMS 0.0015  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+    4.6 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+    4.8 s  Hora sincronizada por NTP
+    5.1 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+    5.6 s  RMS 0.0013  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+    6.1 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+    6.3 s  MQTT conectado a broker.hivemq.com; comandos en cmd/<clave>
+    6.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+    6.8 s  Datos guardados sin conexion: enviados
+    7.2 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+    7.7 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+    8.2 s  RMS 0.0010  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+    8.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+    9.2 s  RMS 0.0015  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+    9.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   10.2 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   10.7 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   11.2 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   11.7 s  RMS 0.0011  pico 0.002  ocup   0%  QUIETO          | REPOSO
+   12.2 s  RMS 0.0010  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   12.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   13.2 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   13.7 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   14.2 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   14.7 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   15.2 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   15.7 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   16.2 s  RMS 0.0013  pico 0.002 ocup  0%  QUIETO          | REPOSO
+   16.7 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   17.2 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   17.7 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   18.2 s  RMS 0.0011  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   18.7 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   19.2 s  RMS 0.0009  pico 0.0016  ocup   0%  QUIETO          | REPOSO
+   19.7 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+   20.2 s  RMS 0.0009  pico0.002  ocup   0%  QUIETO          | REPOSO
+   20.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   21.2 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   21.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   22.2 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   22.7 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   23.2 s  RMS 0.0190  pico 0.0786  ocup  22%  QUIETO          | REPOSO
+   23.7 s  RMS 0.0614  pico 0.2118  ocup  44%  EVALUANDO 0.5 s | REPOSO
+   24.2 s  RMS 0.0628  pico 0.2063  ocup  68%  EVALUANDO 1.0 s | REPOSO
+   24.7 s  RMS 0.0548  pico 0.1689  ocup  80%  EVALUANDO 1.5 s | REPOSO
+   25.2 s  RMS 0.0520  pico 0.1773  ocup  68%  EVENTO 1 2.0 s  | MODERADO
+   25.2 s  >> EVENTO 1 confirmado: MODERADO (RMS max 0.0628 g)
+   25.2 s  >> ALARMA MODERADO (LED rojo fijo, sonido intermitente en la PC)
+   25.7 s  RMS 0.1151  pico 0.3076  ocup  68%  EVENTO 1 2.5 s  | FUERTE
+   25.7 s  >> EVENTO 1 sube a FUERTE (RMS max 0.1151 g)
+   25.7 s  >> Alarma sube a FUERTE (LED rojo rapido, sonido continuo en la PC)
+   26.2 s  RMS 0.0695  pico 0.2515  ocup  66%  EVENTO 1 3.0 s  | FUERTE
+   26.7 s  RMS 0.0837  pico 0.2693  ocup  70%  EVENTO 1 3.5 s  | FUERTE
+   27.2 s  RMS 0.0781  pico 0.3146  ocup  70%  EVENTO 1 4.0 s  | FUERTE
+   27.7 s  RMS 0.0105  pico 0.0235  ocup   6%  EVENTO 1 4.0 s  | FUERTE
+   28.2 s  RMS 0.0025  pico 0.0048  ocup   0%  QUIETO          | FUERTE
+   28.2 s  >> EVENTO 1 terminado: 4.0 s, RMS max 0.1151 g, pico 0.3146 g, FUERTE
+   28.7 s  RMS 0.0015  pico 0.0025  ocup   0%  QUIETO          | FUERTE
+   29.2 s  RMS 0.0011  pico 0.0017  ocup   0%  QUIETO          | FUERTE
+   29.7 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | FUERTE
+   30.2 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | FUERTE
+   30.7 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | FUERTE
+   31.2 s  RMS 0.0014  pico 0.0024  ocup   0%  QUIETO          | FUERTE
+   31.7 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | FUERTE
+   32.2 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | FUERTE
+   32.7 s  RMS 0.0013  pico 0.0021  ocup   0%  QUIETO          | FUERTE
+   33.2 s  RMS 0.0014  pico 0.002z��   0%  QUIETO          | FUERTE
+   33.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | FUERTE
+   34.2 s  RMS 0.0015  pico 0.0035  ocup   0%  QUIETO          | FUERTE
+   34.7 s  RMS 0.0016  pico 0.0030  ocup   0%  QUIETO          | FUERTE
+   35.2 s  RMS 0.0009  pico 0.0017  ocup   0%  QUIETO          | FUERTE
+   35.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | FUERTE
+   36.2 s  RMS 0.0014  pico 0.0034  ocup   0%  QUIETO          | FUERTE
+   36.7 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | FUERTE
+   37.2 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | FUERTE
+   37.7 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | FUERTE
+   38.2 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | FUERTE
+   38.7 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | FUERTE
+   39.2 s  RMS 0.0015  pico 0.0035  ocup   0%  QUIETO          | FUERTE
+   39.7 s  RMS 0.0014  pico 0.0036  ocup   0%  QUIETO          | FUERTE
+   40.2 s  RMS 0.0015  pico 0.0032  ocup   0%  QUIETO          | FUERTE
+   40.7 s  >> Alarma FUERTE confirmada desde el boton a los 15.5 s
+   40.7 s  >> Enfriamiento de 30 s
+   40.7 s  RMS 0.0026  pico 0.0158  ocup   0%  QUIETO          | ENFRIAMIENTO
+   41.2 s  RMS 0.0156  pico 0.0515  ocup  12%  QUIETO          | ENFRIAMIENTO
+   417 s  RMS 00023  pico 0.0044  ocup   0%  QUIETO          | ENFRIAMIENTO
+   42.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   42.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   43.2 s  RMS 0.0010  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+   43.7 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   44.2 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+   44.7 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   45.2 s  RMS 0.0015  pico 0.0033  ocup   0%  QUIETO          | ENFRIAMIENTO
+   45.7 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | ENFRIAMIENTO
+   46.2 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   46.7 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+   47.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   47.7 s  RMS 0.0015  pico 0.0035  ocup   0%  QUIETO          | ENFRIAMIENTO
+   48.2 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   48.7 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+   49.2 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   49.7 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | ENFRIAMIENTO
+   50.2 s  RMS 0.0012  pico 0.0018  ocup   0%  QUIETO          | ENFRIAMIENTO
+   50.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   51.2 s  RMS 0.0016  pico 0.0038  ocup   0%  QUIETO          | ENFRIAMIENTO
+   51.7 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   52.2 s  RMS 0.0017  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   52.7 s  RMS 0.0013  pico 0.0030  ocup   0%  QUIETO          | ENFRIAMIENTO
+   53.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   53.7 s  RMS 0.0015  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   54.2 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   54.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   55.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   55.7 s  RMS 0.0011  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   56.2 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   56.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   57.2 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   57.7 s  RMS 0.0015  pico 0.0034  ocup   0%  QUIETO          | ENFRIAMIENTO
+   58.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   58.7 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | ENFRIAMIENTO
+   59.2 s  RMS 0.0014  pico 0.0030  ocup   0%  QUIETO          | ENFRIAMIENTO
+   59.7 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   60.2 s  RMS 0.0015  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+   60.7 s  RMS 0.0011  pico 0.0017  ocup   0%  QUIETO          | ENFRIAMIENTO
+   61.2 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   61.7 s  RMS 0.0013  pico 0.0039  ocup   0%  QUIETO          | ENFRIAMIENTO
+   62.2 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   62.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   63.2 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   63.7 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+   64.2 s  Memoria libre: Python 73 KB, interna 11 KB; red MQTT
+   64.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   64.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   65.2 s  RMS 0.0014  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   65.7 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+   66.2 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   66.7 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   67.2 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   67.7 s  RMS 0.0014  pico 0.0038  ocup   0%  QUIETO          | ENFRIAMIENTO
+   68.2 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   68.7 s  RMS 0.0010  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   69.2 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+   69.7 s  RMS 0.0015  pico 0.0033  ocup   0%  QUIETO          | ENFRIAMIENTO
+   70.2 s  RMS 0.0014  pico 0.0030  ocup   0%  QUIETO          | ENFRIAMIENTO
+   70.7 s  RMS 0.0017  pico 0.0038  ocup   0%  QUIETO          | ENFRIAMIENTO
+   70.8 s  >> Fin del enfriamiento: reposo
+   71.2 s  RMS 0.0012  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   71.7 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   72.2 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   72.7 s  RMS 0.0015  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+   73.2 s  RMS 0.0015  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   73.7 s  RMS 0.0016  pico 0.0038  ocup   0%  QUIETO          | REPOSO
+   74.2 s  RMS 0.0014  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   74.7 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   75.2 s  RMS 0.0015  pico 0.0039  ocup   0%  QUIETO          | REPOSO
+   75.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   76.2 s  RMS 0.0010  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   76.7 s  RMS 0.0016  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+   77.2 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   77.7 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   78.2 s  RMS 0.0015  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   78.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   79.2 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   79.7 s  RMS 0.0015  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   80.2 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   80.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   81.2 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   81.7 s  RMS 0.0011  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+   82.2 s  RMS 0.0016  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+   82.7 s  RMS 0.0022  pico 0.0060  ocup   0%  QUIETO          | REPOSO
+   83.2 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+   83.7 s  RMS 0.0019  pico 0.0047  ocup   0%  QUIETO          | REPOSO
+   84.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   84.7 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   85.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   85.7 s  RMS 0.0016  pico 0.0041  ocup   0%  QUIETO          | REPOSO
+   86.2 s  RMS 0.0011  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   86.7 s  RMS 0.0011  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+   87.2 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   87.7 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+   88.2 s  RMS 0.0010  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   88.7 s  RMS 0.0014  pico 0.0024  ocup   0%  QUIETO          |REPOSO
+   89.2 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   89.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   90.2 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   90.7 s  RMS 0.0009  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+   91.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   91.7 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   92.2 s  RMS 0.0015  pico 0.0045  ocup   0%  QUIETO          | REPOSO
+   92.7 s  RMS 0.0015  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+   93.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   93.7 s  RMS 0.0015  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   94.2 s  RMS 0.0011  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+   94.7 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+   95.2 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   95.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   96.2 s  RMS 0.0015  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+   96.7 s  RMS 0.0014  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   97.2 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   97.7 s  RMS 0.0015  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+   98.2 s  RMS 0.0015  pico 0.0043  ocup   0%  QUIETO          | REPOSO
+   98.7 s  RMS 0.0010  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+   99.2 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   99.7 s  RMS 0.0016  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  100.2 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  100.7 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  101.2 s  RMS 0.0013  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+  101.7 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  102.2 s  RMS 0.0017  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+  102.7 s  RMS 0.0015  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  103.2 s  RMS 0.0009  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  103.7 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  104.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  104.7 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  105.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  105.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  106.2 s  RMS 0.0013  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  106.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  107.2 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  107.7 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  108.2 s  RMS 0.0013  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  108.7 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  109.2 s  RMS 0.0016  pico 0.0038  ocup   0%  QUIETO          | REPOSO
+  109.7 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  110.2 s  RMS 0.0011  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  110.7 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+  111.2 s  RMS 0.0023  pico 0.0073  ocup   0%  QUIETO          | REPOSO
+  111.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  112.2 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  112.7 s  RMS 0.0010  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  113.2 s  RMS 0.0013  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+  113.7 s  RMS 0.0012  pico 0.0037  ocup   0%  QUIETO          | REPOSO
+  114.2 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  114.7 s  RMS 0.0011  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  115.2 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  115.7 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+  116.2 s  RMS 0.0014  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  116.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  117.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  117.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  118.2s  MS .0012  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+  118.7 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  119.2 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  119.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  120.2 s  RMS 0.0010  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  120.7 s  RMS 0.0010  pico 0.0016  ocup   0%  QUIETO          | REPOSO
+  121.2 s  RMS 0.0010  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  121.7 s  RMS 0.0013  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+  122.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  122.7 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  123.2 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  123.7 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  124.2 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  124.7 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  125.2 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  125.3 s  Memoria libre: Python 72 KB, interna 11 KB; red MQTT
+  125.7 s  RMS 0.0015  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  126.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  126.7 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  127.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  127.7 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+  128.2 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  128.7 s  RMS 0.0016  pico 0.0049  ocup   0%  QUIETO          | REPOSO
+  129.2 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  129.7 s  RMS 0.0015  pico 0.0041  ocup   0%  QUIETO          | REPOSO
+  130.2 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  130.7 s  RMS 0.0011  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  131.2 s  RMS 0.0015  pico 0.0046  ocup   0%  QUIETO          | REPOSO
+  131.7 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  132.2 s  RMS 0.0009  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  132.7 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+  133.2 s  RMS 0.0010  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  133.7 s  RMS 0.0014  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+  134.2 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+  134.7 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  135.2 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  135.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  136.2 s  RMS 0.0015  pico 0.0041  ocup   0%  QUIETO          | REPOSO
+  136.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  137.2 s  RMS 0.0015  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  137.7 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  138.2 s  RMS 0.0016  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+  138.7 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  139.2 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  139.7 s  RMS 0.0013  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+  140.2 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  140.7 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  141.2 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  141.7 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  142.2 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  142.7 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  143.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  143.7 s  RMS 0.0014  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  144.2 s  RMS 0.0011  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  144.7 s  RMS 0.0016  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+  145.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  145.7 s  RMS 0.0011  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  146.2 s  RMS 0.0016  pico 0.0039  ocup   0%  QUIETO          | REPOSO
+  146.7 s  RMS 0.0010  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  147.2 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  147.7 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  148.2 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  148.7 s  RMS 0.0013  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  149.2 s  RMS 0.0011  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  149.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  150.2 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  150.7 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  151.2 s  RMS 0.0015  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  151.7 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  152.2 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  152.7 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+  153.2 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  153.7 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  154.2 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  154.7 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  155.2 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+  155.7 s  RMS 0.0014  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  156.2 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  156.7 s  RMS 0.0012  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  157.2 s  RMS 0.0011  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  157.7 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  158.2 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  158.7 s  RMS 0.0013  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+  159.2 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  159.7 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  160.2 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  160.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  161.2 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO        | REPOSO
+  161.7 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  162.2 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  162.7 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  163.2 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  163.7 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  164.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  164.7 s  RMS 0.0011  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  165.2 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  165.7 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  166.2 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  166.7 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  167.2 s  RMS 0.0012  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  167.7 s  RMS 0.0015  pico 0.0038  ocup   0%  QUIETO          | REPOSO
+  168.2 s  RMS 0.0014  pico 0.0034  ocup   0%  QUIETO          | REPOSO
+  168.7 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  169.2 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  169.7 s  RMS 0.0012  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+  170.2 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  170.7 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  171.2 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  171.7 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  172.2 s  RMS 0.0017  pico 0.0034  ocup   0%  QUIETO          | REPOSO
+  172.7 s  RMS 0.0012  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+  173.2 s  RMS 0.0065  pico 0.0226  ocup   6%  QUIETO          | REPOSO
+  173.7 s  RMS 0.0020  pico 0.0044  ocup   0%  QUIETO          | REPOSO
+  174.2 s  RMS 0.0014  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  174.7 s  RMS 0.0012  pico 0.0034  ocup   0%  QUIETO          | REPOSO
+  175.2 s  RMS 0.0010  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  175.7 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  176.2 s  RMS 0.0015  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+  176.7 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  177.2 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  177.7 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  178.2 s  RMS 0.0013  pico 0.002  ocup   0%  QUIETO          | REPOSO
+  178.7 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  179.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  179.7 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  180.2 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  180.7 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  181.2 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+  181.7 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  182.2 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  182.7 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  183.2 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+
+## Broker (sin lecturas)
+Conectado a broker.hivemq.com, escuchando utp/ds8/sismo-k7q2/esp32-01/#
+13:45:54  conexion       offline (retenido)
+13:45:54  alarma         {"origen": null, "escalada": false, "sonido": "silencio", "t": 1795804996, "nivel": null, "evento": null, "estado": "reposo"} (retenido)
+13:45:54  estado         {"uptime": 105, "red": "Juan", "rssi": -49, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um (retenido)
+13:45:54  panel/alarma   REPOSO (retenido)
+13:45:54  panel/estado   105 s, 73 KB, -49 dBm (retenido)
+13:45:54  panel/evento   MODERADO 8.0 s 0.0638 g (retenido)
+13:46:03  panel/estado   3 s, 85 KB, -- dBm
+13:46:03  panel/alarma   REPOSO
+13:46:03  alarma         {"origen": null, "escalada": false, "sonido": "silencio", "t": 1795805159, "nivel": null, "evento": null, "estado": "reposo"}
+13:46:03  conexion       online
+13:46:03  estado         {"uptime": 3, "red": "Juan", "rssi": null, "modo_noche": false, "armado": true, "mem_interna": 19456, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:46:10  panel/estado   13 s, 76 KB, -50 dBm
+13:46:10  estado         {"uptime": 13, "red": "Juan", "rssi": -50, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:46:20  estado         {"uptime": 23, "red": "Juan", "rssi": -56, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:46:20  panel/estado   23 s, 76 KB, -56 dBm
+13:46:22  eventos        {"rms_max": 0.0628, "tipo": "inicio", "pico_max": 0.2118, "duracion": 2.0, "modo_noche": false, "t": 1795805181, "id": 1, "nivel": "moderado", "inicio": 1795805179}
+13:46:22  panel/evento   MODERADO en curso
+13:46:22  alarma         {"origen": null, "escalada": false, "sonido": "intermitente", "t": 1795805181, "nivel": "moderado", "evento": 1, "estado": "activa"}
+13:46:22  panel/alarma   MODERADO
+13:46:22  eventos        {"rms_max": 0.1151, "tipo": "nivel", "pico_max": 0.3076, "duracion": 2.5, "modo_noche": false, "t": 1795805181, "id": 1, "nivel": "fuerte", "inicio": 1795805179}
+13:46:22  panel/evento   FUERTE en curso
+13:46:22  alarma         {"origen": null, "escalada": false, "sonido": "continuo", "t": 1795805181, "nivel": "fuerte", "evento": 1, "estado": "activa"}
+13:46:22  panel/alarma   FUERTE
+13:46:25  eventos        {"rms_max": 0.1151, "tipo": "fin", "pico_max": 0.3146, "duracion": 4.0, "modo_noche": false, "t": 1795805184, "id": 1, "nivel": "fuerte", "inicio": 1795805179}
+13:46:25  panel/evento   FUERTE 4.0 s 0.1151 g
+13:46:30  panel/estado   33 s, 73 KB, -60 dBm
+13:46:30  estado         {"uptime": 33, "red": "Juan", "rssi": -60, "modo_noche": false, "armado": true, "mem_interna": 10240, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:46:37  alarma         {"origen": "el boton", "escalada": false, "sonido": "silencio", "t": 1795805196, "nivel": "fuerte", "evento": null, "estado": "enfriamiento"}
+13:46:37  panel/alarma   ENFRIAMIENTO
+13:46:40  panel/estado   43 s, 74 KB, -55 dBm
+13:46:40  estado         {"uptime": 43, "red": "Juan", "rssi": -55, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:46:51  panel/estado   54 s, 75 KB, -55 dBm
+13:46:51  estado         {"uptime": 54, "red": "Juan", "rssi": -55, "modo_noche": false, "armado": true, "mem_interna": 13312, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:47:01  panel/estado   64 s, 73 KB, -53 dBm
+13:47:01  estado         {"uptime": 64, "red": "Juan", "rssi": -53, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:47:07  alarma         {"origen": null, "escalada": false, "sonido": "silencio", "t": 1795805227, "nivel": null, "evento": null, "estado": "reposo"}
+13:47:07  panel/alarma   REPOSO
+13:47:11  panel/estado   74 s, 75 KB, -52 dBm
+13:47:11  estado         {"uptime": 74, "red": "Juan", "rssi": -52, "modo_noche": false, "armado": true, "mem_interna": 13312, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:47:21  panel/estado   84 s, 74 KB, -53 dBm
+13:47:21  estado         {"uptime": 84, "red": "Juan", "rssi": -53, "modo_noche": false, "armado": true, "mem_interna": 13312, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:47:31  panel/estado   94 s, 74 KB, -54 dBm
+13:47:31  estado         {"uptime": 94, "red": "Juan", "rssi": -54, "modo_noche": false, "armado": true, "mem_interna": 13312, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "umb
+13:47:42  panel/estado   104 s, 73 KB, -55 dBm
+13:47:42  estado         {"uptime": 104, "red": "Juan", "rssi": -55, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:47:52  panel/estado   115 s, 72 KB, -48 dBm
+13:47:52  estado         {"uptime": 115, "red": "Juan", "rssi": -48, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:02  panel/estado   125 s, 72 KB, -53 dBm
+13:48:02  estado         {"uptime": 125, "red": "Juan", "rssi": -53, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:12  panel/estado   135 s, 73 KB, -59 dBm
+13:48:12  estado         {"uptime": 135, "red": "Juan", "rssi": -59, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:22  panel/estado   145 s, 72 KB, -54 dBm
+13:48:22  estado         {"uptime": 145, "red": "Juan", "rssi": -54, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:32  panel/estado   155 s, 72 KB, -57 dBm
+13:48:32  estado         {"uptime": 155, "red": "Juan", "rssi": -57, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:42  panel/estado   165 s, 72 KB, -54 dBm
+13:48:42  estado         {"uptime": 165, "red": "Juan", "rssi": -54, "modo_noche": false, "armado": true, "mem_interna": 11264, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+13:48:52  panel/estado   176 s, 73 KB, -53 dBm
+13:48:52  estado         {"uptime": 176, "red": "Juan", "rssi": -53, "modo_noche": false, "armado": true, "mem_interna": 11776, "config": {"escalamiento": 60, "fin_evento": 1.0, "enfriamiento": 30, "modo_noche": false, "armado": true, "histeresis": 0.2, "ocupacion_min": 0.3, "umbral_moderado": 0.05, "duracion_min": 2.0, "um
+
+## Laptop (alarma_pc.py)
+13:45:53  Conectado a broker.hivemq.com; esperando al ESP32...
+13:45:53  ESP32 FUERA DE LINEA: la alarma sigue en sus LEDs y su pantalla
+13:45:53  ALARMA REPOSO                  sonido: silencio
+13:46:03  ALARMA REPOSO                  sonido: silencio
+13:46:03  ESP32 en linea
+13:46:22  ALARMA ACTIVA       MODERADO   sonido: intermitente
+13:46:22  ALARMA ACTIVA       FUERTE     sonido: continuo
+13:46:25  Evento 1 terminado: FUERTE, 4.0 s, RMS max 0.1151 g
+13:46:37  ALARMA ENFRIAMIENTO FUERTE     sonido: silencio
+13:47:07  ALARMA REPOSO                  sonido: silencio

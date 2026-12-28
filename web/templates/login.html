@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block titulo %}Iniciar sesión · Sismógrafo{% endblock %}
+{% block clase %}pagina-login{% endblock %}
+{% block cuerpo %}
+<main class="login">
+  <svg class="login-traza" viewBox="0 0 600 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 40 H170 L180 32 L188 50 L196 22 L206 60 L214 14 L224 66 L234 26 L242 52 L250 36 L258 44 L266 40 H600"/>
+  </svg>
+  <h1>Sismógrafo con alerta</h1>
+  <p class="login-sub">Monitoreo del ESP32 del Grupo N°3. Entra con la cuenta que te dio el equipo.</p>
+  <form method="post" action="{{ url_for('iniciar_sesion') }}" class="login-form">
+    <label for="correo">Correo</label>
+    <input id="correo" name="correo" type="email" autocomplete="username" required value="{{ correo }}">
+    <label for="clave">Contraseña</label>
+    <input id="clave" name="clave" type="password" autocomplete="current-password" required>
+    {% if error %}<p class="error" role="alert">{{ error }}</p>{% endif %}
+    <button type="submit">Iniciar sesión</button>
+  </form>
+</main>
+{% endblock %}

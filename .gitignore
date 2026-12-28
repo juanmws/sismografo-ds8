@@ -1,0 +1,20 @@
+__pycache__/
+.venv/
+.vercel/
+*.pyc
+esp32/secretos.py
+pc/.env
+web/.env
+web/.venv/
+web/.env.local
+pc/.sonidos/
+.env
+.env.*
+.DS_Store
+pc/.venv/
+*.log
+esp32/pendientes.jsonl
+# Capturas con la clave de comandos o datos personales
+IMG_2366.PNG
+IMG_2355.JPG
+IMG_2363.jpg

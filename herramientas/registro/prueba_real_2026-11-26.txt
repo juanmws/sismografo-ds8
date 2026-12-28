@@ -1,0 +1,374 @@
+    7.0 s  Movimiento durante la calibracion (desv 0.0168 g): se repite
+    9.2 s  Movimiento durante la calibracion (desv 0.0281 g): se repite
+   11.4 s  Calibracion: reposo X 1.012  Y 0.031  Z 0.050 g, desviacion 0.0037 g
+   11.4 s  Sistema armado, modo normal
+   11.9 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   12.4 s  RMS 0.0061  pico 0.0160  ocup   2%  QUIETO          | REPOSO
+   12.9 s  RMS 0.0017  pico 0.0039  ocup   0%  QUIETO          | REPOSO
+   13.4 s  RMS 0.0058  pico 0.0205  ocup   2%  QUIETO          | REPOSO
+   13.9 s  RMS 0.0059  pico 0.0167  ocup   2%  QUIETO          | REPOSO
+   14.4 s  RMS 0.0101  pico 0.0413  ocup  10%  QUIETO          | REPOSO
+   14.9 s  RMS 0.0152  pico 0.0466  ocup  20%  QUIETO          | REPOSO
+   15.4 s  RMS 0.0037  pico 0.0107  ocup   0%  QUIETO          | REPOSO
+   15.9 s  RMS 0.0016  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   16.4 s  RMS 0.0012  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   16.9 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   17.4 s  RMS 0.0015  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+   17.9 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   18.4 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   18.9 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   19.4 s  RMS 0.0015  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   19.9 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   20.4 s  RMS 0.0058  pico 0.0191  ocup   4%  QUIETO          | REPOSO
+   20.9 s  RMS 0.0029  pico 0.0081  ocup   0%  QUIETO          | REPOSO
+   21.4 s  RMS 0.0033  pico 0.0132  ocup   0%  QUIETO          | REPOSO
+   21.9 s  RMS 0.0033  pico 0.0084  ocup   0%  QUIETO          | REPOSO
+   22.4 s  RMS 0.0033  pico 0.0100  ocup   0%  QUIETO          | REPOSO
+   22.9 s  RMS 0.0019  pico 0.0042  ocup   0%  QUIETO          | REPOSO
+   23.4 s  RMS 0.0511  pico 0.1086  ocup  60%  EVALUANDO 0.5 s | REPOSO
+   23.9 s  RMS 0.0426  pico 0.1003  ocup  54%  EVALUANDO 1.0 s | REPOSO
+   24.4 s  RMS 0.0028  pico 0.0050  ocup   0%  QUIETO          | REPOSO
+   24.4 s  >> Vibracion descartada: duro 1.0 s (minimo 2.0 s), RMS max 0.0511 g
+   24.9 s  RMS 0.0030  pico 0.0099  ocup   0%  QUIETO          | REPOSO
+   25.4 s  RMS 0.0010  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   25.9 s  RMS 0.0014  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   26.4 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+   26.9 s  RMS 0.0342  pico 0.0777  ocup  44%  EVALUANDO 0.5 s | REPOSO
+   27.4 s  RMS 0.0157  pico 0.0467  ocup  20%  QUIETO          | REPOSO
+   27.4 s  >> Vibracion descartada: duro 0.5 s (minimo 2.0 s), RMS max 0.0342 g
+   27.9 s  RMS 0.0205  pico 0.0634  ocup  32%  EVALUANDO 0.5 s | REPOSO
+   28.4 s  RMS 0.0218  pico 0.0533  ocup  36%  EVALUANDO 1.0 s | REPOSO
+   28.9 s  RMS 0.0024  pico 0.0045  ocup   0%  QUIETO          | REPOSO
+   28.9 s  >> Vibracion descartada: duro 1.0 s (minimo 2.0 s), RMS max 0.0218 g
+   29.4 s  RMS 0.0014  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   29.9 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   30.4 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   30.9 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   31.4 s  RMS 0.0013  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+   31.9 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+   32.4 s  RMS 0.0012  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+   32.9 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   33.4 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   33.9 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   34.4 s  RMS 0.0110  pico 0.0349  ocup  14%  QUIETO          | REPOSO
+   34.9 s  RMS 0.0230  pico 0.0842  ocup  28%  QUIETO          | REPOSO
+   34.9 s  >> Impulso aislado ignorado: RMS 0.0230 g, ocupacion 28 %
+   35.4 s  RMS 0.0019  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+   35.9 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+   36.4 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   36.9 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   37.4 s  RMS 0.0015  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   37.9 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   38.4 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+   38.9 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   39.4 s  RMS 0.0010  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   39.9 s  RMS 0.0012  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   40.4 s  RMS 0.0010  pico 0.0017  ocup   0%  QUIETO          | REPOSO
+   40.9 s  RMS 0.0014  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+   41.4 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   41.9 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   42.4 s  RMS 0.0193  pico 0.1007  ocup  10%  QUIETO          | REPOSO
+   42.9 s  RMS 0.0607  pico 0.1557  ocup  84%  EVALUANDO 0.5 s | REPOSO
+   43.4 s  RMS 0.0822  pico 0.2433  ocup  82%  EVALUANDO 1.0 s | REPOSO
+   43.9 s  RMS 0.0923  pico 0.2720  ocup  80%  EVALUANDO 1.5 s | REPOSO
+   44.4 s  RMS 0.1113  pico 0.3215  ocup  84%  EVENTO 1 2.0 s  | FUERTE
+   44.4 s  >> EVENTO 1 confirmado: FUERTE (RMS max 0.1113 g)
+   44.4 s  >> ALARMA FUERTE (LED rojo rapido, sonido continuo en la PC)
+   44.9 s  RMS 0.0944  pico 0.3321  ocup  84%  EVENTO 1 2.5 s  | FUERTE
+   45.4 s  RMS 0.0502  pico 0.2308  ocup  44%  EVENTO 1 3.0 s  | FUERTE
+   45.9 s  RMS 0.0033  pico 0.0100  ocup   0%  EVENTO 1 3.0 s  | FUERTE
+   46.4 s  RMS 0.0019  pico 0.0039  ocup   0%  QUIETO          | FUERTE
+   46.4 s  >> EVENTO 1 terminado: 3.0 s, RMS max 0.1113 g, pico 0.3321 g, FUERTE
+   46.9 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | FUERTE
+   47.4 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | FUERTE
+   47.9 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | FUERTE
+   48.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | FUERTE
+   48.9 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | FUERTE
+   49.4 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | FUERTE
+   49.9 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | FUERTE
+   50.4 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | FUERTE
+   50.9 s  RMS 0.0020  pico 0.0058  ocup   0%  QUIETO          | FUERTE
+   51.4 s  RMS 0.0017  pico 0.0035  ocup   0%  QUIETO          | FUERTE
+   51.8 s  >> Alarma FUERTE confirmada desde el boton a los 7.4 s
+   51.8 s  >> Enfriamiento de 30 s
+   51.9 s  RMS 0.0151  pico 0.0629  ocup  18%  QUIETO          | ENFRIAMIENTO
+   52.4 s  RMS 0.0089  pico 0.0250  ocup   8%  QUIETO          | ENFRIAMIENTO
+   52.9 s  RMS 0.0017  pico 0.0031  ocup   0%  QUIETO          | ENFRIAMIENTO
+   53.4 s  RMS 0.0010  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   53.9 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   54.4 s  RMS 0.0546  pico 0.2028  ocup  18%  QUIETO          | ENFRIAMIENTO
+   54.4 s  >> Impulso aislado ignorado: RMS 0.0546 g, ocupacion 18 %
+   54.9 s  RMS 0.1144  pico 0.3703  ocup  90%  EVALUANDO 0.5 s | ENFRIAMIENTO
+   55.4 s  RMS 0.1705  pico 0.6179  ocup  94%  EVALUANDO 1.0 s | ENFRIAMIENTO
+   55.9 s  RMS 0.1585  pico 0.5260  ocup  94%  EVALUANDO 1.5 s | ENFRIAMIENTO
+   56.4 s  RMS 0.1765  pico 0.4049  ocup  96%  EVENTO 2 2.0 s  | ENFRIAMIENTO
+   56.4 s  >> EVENTO 2 confirmado: FUERTE (RMS max 0.1765 g)
+   56.4 s  >> Evento registrado sin alarma (enfriamiento)
+   56.9 s  RMS 0.0550  pico 0.1271  ocup 100%  EVENTO 2 2.5 s  | ENFRIAMIENTO
+   57.4 s  RMS 0.0118  pico 0.0220  ocup  12%  EVENTO 2 2.5 s  | ENFRIAMIENTO
+   57.9 s  RMS 0.0030  pico 0.0052  ocup   0%  QUIETO          | ENFRIAMIENTO
+   57.9 s  >> EVENTO 2 terminado: 2.5 s, RMS max 0.1765 g, pico 0.6179 g, FUERTE
+   58.4 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   58.9 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   59.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   59.9 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+   60.4 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+   60.9 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   61.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   61.9 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   62.4 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | ENFRIAMIENTO
+   62.9 s  RMS 0.0014  pico 0.0035  ocup   0%  QUIETO          | ENFRIAMIENTO
+   63.4 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+   63.9 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+   64.4 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   64.9 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+   65.4 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+   65.9 s  RMS 0.0015  pico 0.0030  ocup   0%  QUIETO          | ENFRIAMIENTO
+   66.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   66.9 s  RMS 0.0015  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+   67.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   67.9 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   68.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   68.9 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | ENFRIAMIENTO
+   69.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+   69.9 s  RMS 0.0025  pico 0.0086  ocup   0%  QUIETO          | ENFRIAMIENTO
+   70.4 s  RMS 0.0041  pico 0.0107  ocup   0%  QUIETO          | ENFRIAMIENTO
+   70.9 s  RMS 0.0063  pico 0.0191  ocup   4%  QUIETO          | ENFRIAMIENTO
+   71.4 s  RMS 0.0178  pico 0.0331  ocup  44%  QUIETO          | ENFRIAMIENTO
+   71.9 s  RMS 0.0275  pico 0.0669  ocup  62%  EVALUANDO 0.5 s | ENFRIAMIENTO
+   72.4 s  RMS 0.0371  pico 0.0814  ocup  76%  EVALUANDO 1.0 s | ENFRIAMIENTO
+   72.9 s  RMS 0.0085  pico 0.0249  ocup   6%  QUIETO          | ENFRIAMIENTO
+   72.9 s  >> Vibracion descartada: duro 1.0 s (minimo 2.0 s), RMS max 0.0371 g
+   73.4 s  RMS 0.0624  pico 0.2736  ocup  46%  EVALUANDO 0.5 s | ENFRIAMIENTO
+   73.9 s  RMS 0.0574  pico 0.1779  ocup  68%  EVALUANDO 1.0 s | ENFRIAMIENTO
+   74.4 s  RMS 0.0090  pico 0.0289  ocup  10%  QUIETO          | ENFRIAMIENTO
+   74.4 s  >> Vibracion descartada: duro 1.0 s (minimo 2.0 s), RMS max 0.0624 g
+   74.9 s  RMS 0.0016  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+   75.4 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   75.9 s  RMS 0.0019  pico 0.0041  ocup   0%  QUIETO          | ENFRIAMIENTO
+   76.4 s  RMS 0.0017  pico 0.0033  ocup   0%  QUIETO          | ENFRIAMIENTO
+   76.9 s  RMS 0.0073  pico 0.0256  ocup   8%  QUIETO          | ENFRIAMIENTO
+   77.4 s  RMS 0.0375  pico 0.0814  ocup  72%  EVALUANDO 0.5 s | ENFRIAMIENTO
+   77.9 s  RMS 0.0609  pico 0.1056  ocup  88%  EVALUANDO 1.0 s | ENFRIAMIENTO
+   78.4 s  RMS 0.0421  pico 0.0970  ocup  78%  EVALUANDO 1.5 s | ENFRIAMIENTO
+   78.9 s  RMS 0.0088  pico 0.0269  ocup   8%  QUIETO          | ENFRIAMIENTO
+   78.9 s  >> Vibracion descartada: duro 1.5 s (minimo 2.0 s), RMS max 0.0609 g
+   79.4 s  RMS 0.0021  pico 0.0039  ocup   0%  QUIETO          | ENFRIAMIENTO
+   79.9 s  RMS 0.0037  pico 0.0158  ocup   0%  QUIETO          | ENFRIAMIENTO
+   80.4 s  RMS 0.0017  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+   80.9 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+   81.4 s  RMS 0.0015  pico 0.0043  ocup   0%  QUIETO          | ENFRIAMIENTO
+   81.9 s  >> Fin del enfriamiento: reposo
+   81.9 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   82.4 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+   82.9 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   83.4 s  RMS 0.0013  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+   83.9 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   84.4 s  RMS 0.0015  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   84.9 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   85.4 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+   85.9 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   86.4 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   86.9 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   87.4 s  RMS 0.0013  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   87.9 s  RMS 0.0014  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+   88.4 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   88.9 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+   89.4 s  RMS 0.0014  pico 0.0029  ocup   0%  QUIETO          | REPOSO
+   89.9 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+   90.4 s  RMS 0.0021  pico 0.0044  ocup   0%  QUIETO          | REPOSO
+   90.9 s  RMS 0.0019  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+   91.4 s  RMS 0.0015  pico 0.0045  ocup   0%  QUIETO          | REPOSO
+   91.9 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+   92.4 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   92.9 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   93.4 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+   93.9 s  RMS 0.0013  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+   94.4 s  RMS 0.0016  pico 0.0046  ocup   0%  QUIETO          | REPOSO
+   94.9 s  RMS 0.0016  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+   95.4 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   95.9 s  RMS 0.0017  pico 0.0036  ocup   0%  QUIETO          | REPOSO
+   96.4 s  RMS 0.0016  pico 0.0032  ocup   0%  QUIETO          | REPOSO
+   96.9 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+   97.4 s  RMS 0.0010  pico 0.0018  ocup   0%  QUIETO          | REPOSO
+   97.9 s  RMS 0.0011  pico 0.0026  ocup   0%  QUIETO          | REPOSO
+   98.4 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+   98.9 s  RMS 0.0016  pico 0.0034  ocup   0%  QUIETO          | REPOSO
+   99.4 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+   99.9 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  100.4 s  RMS 0.0014  pico 0.0039  ocup   0%  QUIETO          | REPOSO
+  100.9 s  RMS 0.0013  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  101.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  101.9 s  RMS 0.0015  pico 0.0043  ocup   0%  QUIETO          | REPOSO
+  102.4 s  RMS 0.0030  pico 0.0079  ocup   0%  QUIETO          | REPOSO
+  102.9 s  RMS 0.0068  pico 0.0172  ocup   4%  QUIETO          | REPOSO
+  103.4 s  RMS 0.0016  pico 0.0038  ocup   0%  QUIETO          | REPOSO
+  103.9 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  104.4 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | REPOSO
+  104.9 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  105.4 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | REPOSO
+  105.9 s  RMS 0.0014  pico 0.0033  ocup   0%  QUIETO          | REPOSO
+  106.4 s  RMS 0.0037  pico 0.0138  ocup   0%  QUIETO          | REPOSO
+  106.9 s  RMS 0.0065  pico 0.0312  ocup   4%  QUIETO          | REPOSO
+  107.4 s  RMS 0.0152  pico 0.0444  ocup  12%  QUIETO          | REPOSO
+  107.9 s  RMS 0.0019  pico 0.0034  ocup   0%  QUIETO          | REPOSO
+  108.3 s  >> Boton: no hay alarma pendiente
+  108.4 s  RMS 0.0128  pico 0.0373  ocup  16%  QUIETO          | REPOSO
+  108.9 s  RMS 0.0131  pico 0.0430  ocup  10%  QUIETO          | REPOSO
+  109.4 s  RMS 0.0019  pico 0.0031  ocup   0%  QUIETO          | REPOSO
+  109.9 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | REPOSO
+  110.4 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  110.9 s  RMS 0.0030  pico 0.0074  ocup   0%  QUIETO          | REPOSO
+  111.4 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  111.9 s  RMS 0.0012  pico 0.0035  ocup   0%  QUIETO          | REPOSO
+  112.4 s  RMS 0.0013  pico 0.0023  ocup   0%  QUIETO          | REPOSO
+  112.9 s  RMS 0.0014  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  113.4 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | REPOSO
+  113.9 s  RMS 0.0010  pico 0.0020  ocup   0%  QUIETO          | REPOSO
+  114.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | REPOSO
+  114.9 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  115.4 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | REPOSO
+  115.9 s  RMS 0.0012  pico 0.0030  ocup   0%  QUIETO          | REPOSO
+  116.4 s  RMS 0.0059  pico 0.0230  ocup   4%  QUIETO          | REPOSO
+  116.9 s  RMS 0.0153  pico 0.0440  ocup  26%  QUIETO          | REPOSO
+  117.4 s  RMS 0.0144  pico 0.0534  ocup  16%  QUIETO          | REPOSO
+  117.9 s  RMS 0.0201  pico 0.0701  ocup  22%  QUIETO          | REPOSO
+  117.9 s  >> Impulso aislado ignorado: RMS 0.0201 g, ocupacion 22 %
+  118.4 s  RMS 0.0140  pico 0.0388  ocup  18%  QUIETO          | REPOSO
+  118.9 s  RMS 0.0018  pico 0.0041  ocup   0%  QUIETO          | REPOSO
+  119.4 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | REPOSO
+  119.9 s  RMS 0.0033  pico 0.0077  ocup   0%  QUIETO          | REPOSO
+  120.4 s  RMS 0.0262  pico 0.0778  ocup  36%  EVALUANDO 0.5 s | REPOSO
+  120.9 s  RMS 0.0612  pico 0.1104  ocup  86%  EVALUANDO 1.0 s | REPOSO
+  121.4 s  RMS 0.0864  pico 0.1571  ocup  86%  EVALUANDO 1.5 s | REPOSO
+  121.9 s  RMS 0.0762  pico 0.1610  ocup  94%  EVENTO 3 2.0 s  | MODERADO
+  121.9 s  >> EVENTO 3 confirmado: MODERADO (RMS max 0.0864 g)
+  121.9 s  >> ALARMA MODERADO (LED rojo fijo, sonido intermitente en la PC)
+  122.4 s  RMS 0.0314  pico 0.0975  ocup  60%  EVENTO 3 2.5 s  | MODERADO
+  122.9 s  RMS 0.0046  pico 0.0140  ocup   0%  EVENTO 3 2.5 s  | MODERADO
+  123.4 s  RMS 0.0014  pico 0.0029  ocup   0%  QUIETO          | MODERADO
+  123.4 s  >> EVENTO 3 terminado: 2.5 s, RMS max 0.0864 g, pico 0.1610 g, MODERADO
+  123.9 s  RMS 0.0014  pico 0.0025  ocup   0%  QUIETO          | MODERADO
+  124.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | MODERADO
+  124.9 s  RMS 0.0018  pico 0.0033  ocup   0%  QUIETO          | MODERADO
+  125.4 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | MODERADO
+  125.9 s  RMS 0.2119  pico 0.7971  ocup  88%  EVALUANDO 0.5 s | MODERADO
+  126.4 s  RMS 0.0171  pico 0.0369  ocup  44%  EVALUANDO 1.0 s | MODERADO
+  126.9 s  RMS 0.0038  pico 0.0070  ocup   0%  QUIETO          | MODERADO
+  126.9 s  >> Vibracion descartada: duro 1.0 s (minimo 2.0 s), RMS max 0.2119 g
+  127.4 s  RMS 0.0013  pico 0.0021  ocup   0%  QUIETO          | MODERADO
+  127.9 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | MODERADO
+  128.4 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | MODERADO
+  128.9 s  RMS 0.0014  pico 0.0033  ocup   0%  QUIETO          | MODERADO
+  129.4 s  RMS 0.0018  pico 0.0040  ocup   0%  QUIETO          | MODERADO
+  129.9 s  RMS 0.0028  pico 0.0074  ocup   0%  QUIETO          | MODERADO
+  130.4 s  RMS 0.0021  pico 0.0054  ocup   0%  QUIETO          | MODERADO
+  130.9 s  RMS 0.0019  pico 0.0047  ocup   0%  QUIETO          | MODERADO
+  131.4 s  RMS 0.0016  pico 0.0032  ocup   0%  QUIETO          | MODERADO
+  131.9 s  RMS 0.0025  pico 0.0059  ocup   0%  QUIETO          | MODERADO
+  132.4 s  RMS 0.0017  pico 0.0037  ocup   0%  QUIETO          | MODERADO
+  132.9 s  RMS 0.0015  pico 0.0035  ocup   0%  QUIETO          | MODERADO
+  133.4 s  RMS 0.0014  pico 0.0030  ocup   0%  QUIETO          | MODERADO
+  133.9 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | MODERADO
+  134.4 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | MODERADO
+  134.9 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | MODERADO
+  135.4 s  RMS 0.0015  pico 0.0036  ocup   0%  QUIETO          | MODERADO
+  135.9 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | MODERADO
+  136.4 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | MODERADO
+  136.9 s  RMS 0.0015  pico 0.0034  ocup   0%  QUIETO          | MODERADO
+  137.4 s  RMS 0.0011  pico 0.0028  ocup   0%  QUIETO          | MODERADO
+  137.9 s  RMS 0.0014  pico 0.0037  ocup   0%  QUIETO          | MODERADO
+  138.4 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | MODERADO
+  138.9 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | MODERADO
+  139.4 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | MODERADO
+  139.9 s  RMS 0.0013  pico 0.0041  ocup   0%  QUIETO          | MODERADO
+  140.4 s  RMS 0.0022  pico 0.0047  ocup   0%  QUIETO          | MODERADO
+  140.9 s  RMS 0.0276  pico 0.0704  ocup  46%  EVALUANDO 0.5 s | MODERADO
+  141.4 s  RMS 0.0779  pico 0.1503  ocup  98%  EVALUANDO 1.0 s | MODERADO
+  141.9 s  RMS 0.1327  pico 0.2676  ocup  96%  EVALUANDO 1.5 s | MODERADO
+  142.4 s  RMS 0.1026  pico 0.1967  ocup  94%  EVENTO 4 2.0 s  | FUERTE
+  142.4 s  >> EVENTO 4 confirmado: FUERTE (RMS max 0.1327 g)
+  142.4 s  >> Alarma sube a FUERTE (LED rojo rapido, sonido continuo en la PC)
+  142.9 s  RMS 0.0559  pico 0.1389  ocup  86%  EVENTO 4 2.5 s  | FUERTE
+  143.4 s  RMS 0.0863  pico 0.1727  ocup  90%  EVENTO 4 3.0 s  | FUERTE
+  143.9 s  RMS 0.0067  pico 0.0143  ocup   0%  EVENTO 4 3.0 s  | FUERTE
+  144.4 s  RMS 0.0016  pico 0.0030  ocup   0%  QUIETO          | FUERTE
+  144.4 s  >> EVENTO 4 terminado: 3.0 s, RMS max 0.1327 g, pico 0.2676 g, FUERTE
+  144.9 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | FUERTE
+  145.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | FUERTE
+  145.9 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | FUERTE
+  146.4 s  RMS 0.0013  pico 0.0031  ocup   0%  QUIETO          | FUERTE
+  146.9 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | FUERTE
+  147.4 s  RMS 0.0012  pico 0.0021  ocup   0%  QUIETO          | FUERTE
+  147.9 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | FUERTE
+  148.4 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | FUERTE
+  148.9 s  RMS 0.0010  pico 0.0019  ocup   0%  QUIETO          | FUERTE
+  149.4 s  RMS 0.0014  pico 0.0028  ocup   0%  QUIETO          | FUERTE
+  149.9 s  RMS 0.0013  pico 0.0022  ocup   0%  QUIETO          | FUERTE
+  150.4 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | FUERTE
+  150.9 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | FUERTE
+  151.4 s  RMS 0.0014  pico 0.0023  ocup   0%  QUIETO          | FUERTE
+  151.9 s  RMS 0.0014  pico 0.0024  ocup   0%  QUIETO          | FUERTE
+  152.4 s  RMS 0.0015  pico 0.0044  ocup   0%  QUIETO          | FUERTE
+  152.9 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | FUERTE
+  153.4 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | FUERTE
+  153.9 s  RMS 0.0012  pico 0.0023  ocup   0%  QUIETO          | FUERTE
+  154.4 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | FUERTE
+  154.8 s  >> Alarma FUERTE confirmada desde el boton a los 32.9 s
+  154.8 s  >> Enfriamiento de 30 s
+  154.9 s  RMS 0.0087  pico 0.0257  ocup  12%  QUIETO          | ENFRIAMIENTO
+  155.4 s  RMS 0.0234  pico 0.0979  ocup  16%  QUIETO          | ENFRIAMIENTO
+  155.4 s  >> Impulso aislado ignorado: RMS 0.0234 g, ocupacion 16 %
+  155.9 s  RMS 0.0030  pico 0.0056  ocup   0%  QUIETO          | ENFRIAMIENTO
+  156.4 s  RMS 0.0014  pico 0.0031  ocup   0%  QUIETO          | ENFRIAMIENTO
+  156.9 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+  157.4 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+  157.9 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+  158.4 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+  158.9 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+  159.4 s  RMS 0.0011  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+  159.9 s  RMS 0.0014  pico 0.0027  ocup   0%  QUIETO          | ENFRIAMIENTO
+  160.4 s  RMS 0.0015  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+  160.9 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+  161.4 s  RMS 0.0015  pico 0.0034  ocup   0%  QUIETO          | ENFRIAMIENTO
+  161.9 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | ENFRIAMIENTO
+  162.4 s  RMS 0.0011  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+  162.9 s  RMS 0.0013  pico 0.0027  ocup   0%  QUIETO          | ENFRIAMIENTO
+  163.4 s  RMS 0.0011  pico 0.0019  ocup   0%  QUIETO          | ENFRIAMIENTO
+  163.9 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+  164.4 s  RMS 0.0013  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+  164.9 s  RMS 0.0014  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+  165.4 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+  165.9 s  RMS 0.0012  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+  166.4 s  RMS 0.0013  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+  166.9 s  RMS 0.0011  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+  167.4 s  RMS 0.0009  pico 0.0016  ocup   0%  QUIETO          | ENFRIAMIENTO
+  167.9 s  RMS 0.0013  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+  168.4 s  RMS 0.0012  pico 0.0020  ocup   0%  QUIETO          | ENFRIAMIENTO
+  168.9 s  RMS 0.0013  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+  169.4 s  RMS 0.0014  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+  169.9 s  RMS 0.0014  pico 0.0034  ocup   0%  QUIETO          | ENFRIAMIENTO
+  170.4 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+  170.9 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+  171.4 s  RMS 0.0011  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+  171.9 s  RMS 0.0013  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+  172.4 s  RMS 0.0011  pico 0.0021  ocup   0%  QUIETO          | ENFRIAMIENTO
+  172.9 s  RMS 0.0013  pico 0.0028  ocup   0%  QUIETO          | ENFRIAMIENTO
+  173.4 s  RMS 0.0011  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO
+  173.9 s  RMS 0.0012  pico 0.0026  ocup   0%  QUIETO          | ENFRIAMIENTO
+  174.4 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+  174.9 s  RMS 0.0012  pico 0.0024  ocup   0%  QUIETO          | ENFRIAMIENTO
+  175.4 s  RMS 0.0014  pico 0.0032  ocup   0%  QUIETO          | ENFRIAMIENTO
+  175.9 s  RMS 0.0012  pico 0.0029  ocup   0%  QUIETO          | ENFRIAMIENTO
+  176.4 s  RMS 0.0010  pico 0.0023  ocup   0%  QUIETO          | ENFRIAMIENTO
+  176.9 s  RMS 0.0012  pico 0.0022  ocup   0%  QUIETO          | ENFRIAMIENTO
+  177.4 s  RMS 0.0125  pico 0.0458  ocup  16%  QUIETO          | ENFRIAMIENTO
+  177.9 s  RMS 0.0154  pico 0.0385  ocup  22%  QUIETO          | ENFRIAMIENTO
+  178.4 s  RMS 0.0132  pico 0.0450  ocup  16%  QUIETO          | ENFRIAMIENTO
+  178.9 s  RMS 0.0128  pico 0.0383  ocup  18%  QUIETO          | ENFRIAMIENTO
+  179.4 s  RMS 0.0548  pico 0.2218  ocup  62%  EVALUANDO 0.5 s | ENFRIAMIENTO
+  179.9 s  RMS 0.0085  pico 0.0190  ocup  10%  QUIETO          | ENFRIAMIENTO
+  179.9 s  >> Vibracion descartada: duro 0.5 s (minimo 2.0 s), RMS max 0.0548 g
+  180.4 s  RMS 0.0022  pico 0.0058  ocup   0%  QUIETO          | ENFRIAMIENTO
+  180.9 s  RMS 0.0012  pico 0.0027  ocup   0%  QUIETO          | ENFRIAMIENTO
+  181.4 s  RMS 0.0012  pico 0.0025  ocup   0%  QUIETO          | ENFRIAMIENTO

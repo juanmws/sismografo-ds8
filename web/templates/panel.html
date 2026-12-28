@@ -1,0 +1,119 @@
+{% extends "base.html" %}
+{% block titulo %}Sismógrafo · esp32-01{% endblock %}
+{% block cuerpo %}
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<header class="barra">
+  <div class="marca">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M2 16h6l3-9 4 18 4-14 3 8 2-3h6"/></svg>
+    <span>Sismógrafo</span>
+  </div>
+  <p class="conexion" id="conexion" data-estado="desconocido">Buscando al ESP32…</p>
+  <form method="post" action="{{ url_for('cerrar_sesion') }}" class="usuario">
+    <span>{{ correo }}</span>
+    <button type="submit" class="enlace">Cerrar sesión</button>
+  </form>
+</header>
+
+<section class="alarma" id="alarma" data-nivel="reposo" aria-live="polite">
+  <div class="alarma-texto">
+    <h1 id="alarma-titulo">Sin datos todavía</h1>
+    <p id="alarma-detalle">Esperando el primer mensaje del sismógrafo.</p>
+  </div>
+  <div class="alarma-acciones" id="alarma-acciones" hidden>
+    <button data-comando="CONFIRMAR" class="boton-fuerte">Confirmar alarma</button>
+    <button data-comando="SILENCIAR">Silenciar sonido</button>
+  </div>
+</section>
+
+<section class="sismograma" aria-label="Sismograma en vivo">
+  <div class="lectura">
+    <p class="lectura-valor"><span id="rms-actual">–</span><small> g</small></p>
+    <p class="lectura-nombre">Intensidad RMS ahora</p>
+    <p class="lectura-sec">Máxima del último evento: <b id="rms-evento">–</b></p>
+    <p class="lectura-sec" id="vivo">Conectando el sismograma…</p>
+  </div>
+  <canvas id="traza" height="260" role="img" aria-label="Aceleración de los últimos 60 segundos"></canvas>
+</section>
+
+<section class="mapa-seccion" aria-labelledby="titulo-mapa">
+  <div class="mapa-texto">
+    <h2 id="titulo-mapa">Dónde fue</h2>
+    <p>El sismógrafo está en el Edificio 3 de la Facultad de Ingeniería de Sistemas Computacionales, en el campus Víctor Levi Sasso de la UTP. Cada evento del historial es una vibración medida en este punto.</p>
+    <p class="nota">El sensor mide la vibración en su sitio; no calcula dónde se originó un sismo.</p>
+    <h3>Últimas vibraciones aquí</h3>
+    <ol class="sismos" id="locales"><li class="vacio">Sin vibraciones registradas todavía.</li></ol>
+  </div>
+  <div id="mapa" role="region" aria-label="Mapa con la ubicación del sismógrafo en la UTP"></div>
+</section>
+
+<div class="columnas">
+  <section class="historial">
+    <div class="titulo-seccion">
+      <h2>Historial de eventos</h2>
+      <a id="csv" href="{{ url_for('api_eventos_csv') }}" class="boton">Descargar CSV</a>
+    </div>
+    <form id="filtros" class="filtros">
+      <label>Desde <input type="date" name="desde"></label>
+      <label>Hasta <input type="date" name="hasta"></label>
+      <label>Nivel
+        <select name="nivel">
+          <option value="">Todos</option><option value="leve">Leve</option>
+          <option value="moderado">Moderado</option><option value="fuerte">Fuerte</option>
+        </select>
+      </label>
+      <button type="submit">Filtrar</button>
+    </form>
+    <div class="tabla-envoltura">
+      <table>
+        <thead><tr><th>Inicio</th><th>Nivel</th><th class="num">Duración</th><th class="num">RMS máx.</th><th class="num">Pico</th><th>Confirmación</th></tr></thead>
+        <tbody id="eventos"><tr><td colspan="6" class="vacio">Cargando…</td></tr></tbody>
+      </table>
+    </div>
+  </section>
+
+  <aside class="lateral">
+    <section>
+      <h2>Dispositivo</h2>
+      <dl class="datos" id="datos">
+        <dt>Última conexión</dt><dd id="d-conexion">–</dd>
+        <dt>Tiempo encendido</dt><dd id="d-uptime">–</dd>
+        <dt>Memoria libre</dt><dd id="d-memoria">–</dd>
+        <dt>Señal Wi‑Fi</dt><dd id="d-rssi">–</dd>
+        <dt>Modo</dt><dd id="d-modo">–</dd>
+        <dt>Umbrales</dt><dd id="d-umbrales">–</dd>
+      </dl>
+    </section>
+
+    <section>
+      <h2>Controles</h2>
+      <div class="controles">
+        <button data-comando="CALIBRAR" title="El sensor debe estar quieto durante 2 s">Calibrar reposo</button>
+        <button data-comando="ARMAR">Armar</button>
+        <button data-comando="DESARMAR">Desarmar</button>
+        <button data-comando="ESTADO">Pedir estado</button>
+      </div>
+      <label class="interruptor">
+        <input type="checkbox" id="noche">
+        <span>Modo noche: solo suenan los eventos fuertes</span>
+      </label>
+      <form id="umbrales" class="umbrales">
+        <label>Leve (g)<input name="LEVE" type="number" step="0.001" min="0.005" max="1"></label>
+        <label>Moderado (g)<input name="MODERADO" type="number" step="0.001" min="0.01" max="1.5"></label>
+        <label>Fuerte (g)<input name="FUERTE" type="number" step="0.001" min="0.02" max="2"></label>
+        <label>Duración mínima (s)<input name="DURACION" type="number" step="0.5" min="0.5" max="10"></label>
+        <button type="submit">Guardar umbrales</button>
+      </form>
+      <p class="respuesta" id="respuesta" aria-live="polite"></p>
+    </section>
+
+    <section>
+      <h2>Últimos comandos</h2>
+      <ol class="comandos" id="comandos"><li class="vacio">Sin comandos todavía.</li></ol>
+    </section>
+  </aside>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="{{ url_for('static', filename='panel.js') }}"></script>
+{% endblock %}

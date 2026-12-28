@@ -1,0 +1,303 @@
+{
+  "version": 1,
+  "author": "juan wilson",
+  "editor": "wokwi",
+  "parts": [
+    {
+      "type": "wokwi-esp32-devkit-v1",
+      "id": "esp",
+      "top": 0,
+      "left": 0,
+      "attrs": {
+        "env": "micropython-20260406-v1.28.0"
+      }
+    },
+    {
+      "type": "wokwi-mpu6050",
+      "id": "imu",
+      "top": -95,
+      "left": 150,
+      "attrs": {}
+    },
+    {
+      "type": "board-ssd1306",
+      "id": "oled",
+      "top": 200,
+      "left": 150,
+      "attrs": {
+        "i2cAddress": "0x3c"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_rojo",
+      "top": -80,
+      "left": -95,
+      "attrs": {
+        "color": "red"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_amarillo",
+      "top": -80,
+      "left": -140,
+      "attrs": {
+        "color": "yellow"
+      }
+    },
+    {
+      "type": "wokwi-led",
+      "id": "led_verde",
+      "top": -80,
+      "left": -185,
+      "attrs": {
+        "color": "green"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_rojo",
+      "top": -5,
+      "left": -99.5,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_amarillo",
+      "top": -5,
+      "left": -144.5,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-resistor",
+      "id": "r_verde",
+      "top": -5,
+      "left": -189.5,
+      "rotate": 90,
+      "attrs": {
+        "value": "220"
+      }
+    },
+    {
+      "type": "wokwi-pushbutton",
+      "id": "boton",
+      "top": -94,
+      "left": -255,
+      "rotate": 90,
+      "attrs": {
+        "color": "blue",
+        "label": "CONFIRMAR"
+      }
+    }
+  ],
+  "connections": [
+    [
+      "esp:TX0",
+      "$serialMonitor:RX",
+      "",
+      []
+    ],
+    [
+      "esp:RX0",
+      "$serialMonitor:TX",
+      "",
+      []
+    ],
+    [
+      "led_rojo:A",
+      "r_rojo:1",
+      "red",
+      []
+    ],
+    [
+      "r_rojo:2",
+      "esp:D25",
+      "red",
+      [
+        "v60.5"
+      ]
+    ],
+    [
+      "led_amarillo:A",
+      "r_amarillo:1",
+      "gold",
+      []
+    ],
+    [
+      "r_amarillo:2",
+      "esp:D27",
+      "gold",
+      [
+        "v70.5"
+      ]
+    ],
+    [
+      "led_verde:A",
+      "r_verde:1",
+      "green",
+      []
+    ],
+    [
+      "r_verde:2",
+      "esp:D26",
+      "green",
+      [
+        "v80.5"
+      ]
+    ],
+    [
+      "boton:1.r",
+      "esp:D14",
+      "blue",
+      [
+        "v150"
+      ]
+    ],
+    [
+      "led_rojo:C",
+      "esp:GND.2",
+      "black",
+      [
+        "v6",
+        "h-20",
+        "v-108",
+        "h-245",
+        "v315",
+        "h340",
+        "v-26"
+      ]
+    ],
+    [
+      "led_amarillo:C",
+      "esp:GND.2",
+      "black",
+      [
+        "v6",
+        "h-20",
+        "v-108",
+        "h-200",
+        "v315",
+        "h340",
+        "v-26"
+      ]
+    ],
+    [
+      "led_verde:C",
+      "esp:GND.2",
+      "black",
+      [
+        "v6",
+        "h-20",
+        "v-108",
+        "h-155",
+        "v315",
+        "h340",
+        "v-26"
+      ]
+    ],
+    [
+      "boton:2.r",
+      "esp:GND.2",
+      "black",
+      [
+        "v6",
+        "h-36.7",
+        "v-116",
+        "h-86",
+        "v315",
+        "h340",
+        "v-26"
+      ]
+    ],
+    [
+      "esp:D22",
+      "imu:SCL",
+      "blue",
+      [
+        "h30",
+        "v-143",
+        "h74"
+      ]
+    ],
+    [
+      "esp:D21",
+      "imu:SDA",
+      "green",
+      [
+        "h40",
+        "v-162",
+        "h55"
+      ]
+    ],
+    [
+      "imu:GND",
+      "esp:GND.2",
+      "black",
+      [
+        "v-51",
+        "h-560",
+        "v315",
+        "h340",
+        "v-26"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "imu:VCC",
+      "red",
+      [
+        "h159",
+        "v-263",
+        "h-36"
+      ]
+    ],
+    [
+      "esp:D22",
+      "oled:SCL",
+      "blue",
+      [
+        "h30",
+        "v142",
+        "h76"
+      ]
+    ],
+    [
+      "esp:D21",
+      "oled:SDA",
+      "green",
+      [
+        "h40",
+        "v103",
+        "h76"
+      ]
+    ],
+    [
+      "esp:GND.1",
+      "oled:GND",
+      "black",
+      [
+        "h15",
+        "v47",
+        "h72"
+      ]
+    ],
+    [
+      "esp:3V3",
+      "oled:VCC",
+      "red",
+      [
+        "h5",
+        "v27",
+        "h92"
+      ]
+    ]
+  ],
+  "dependencies": {}
+}

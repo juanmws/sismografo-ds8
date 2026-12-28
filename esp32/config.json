@@ -1,0 +1,1 @@
+{"umbral_leve": 0.02, "umbral_moderado": 0.05, "umbral_fuerte": 0.10, "histeresis": 0.20, "ocupacion_min": 0.30, "duracion_min": 2.0, "fin_evento": 1.0, "enfriamiento": 30, "escalamiento": 60, "modo_noche": false, "armado": true}
